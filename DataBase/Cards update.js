@@ -620,7 +620,46 @@ const cards = [
   "infos": [
     "Megumi Fushiguro est un exorciste de grade 2 prodige de Jujutsu Kaisen utilisant la Technique des Dix Ombres, invocations de shikigamis et manipulation des ombres. Il peut plonger sa main rapidement dans une flaque d'ombre qui se forme sur le sol en dessous de lui pour en tirer une arme soit un katana de 1m, un nunchaku de 2m de portée. Son extension de territoire est sans barrière donc un espace ouvert sur seulement 20m et peut être quitter."
   ]
-}
+}, 
+  {
+  "name": "Nobara",
+  "grade": "Bronze",
+  "rarete": "Sparking",
+  "category": "S-",
+  "univers": "Jujutsu Kaisen",
+  "images": ["https://files.catbox.moe/nobara1.jpg"],
+  "card": "https://files.catbox.moe/nobara2.jpg",
+  "Price": "100k",
+  "specs": {
+    "force": 1,
+    "speed": 1,
+    "attacks": 1
+  },
+  "Moves": "[BASIC]: *RESONANCE : Nobara doit avoir récupéré une partie du corps de l'adversaire avant (cheveux, membres, etc.) ou une pointe imbibée du sang de l'adversaire. Elle sort une poupée qu'elle tient dans sa main ou jette au sol avec l'élément lié à la cible attaché à la poupée, puis Nobara frappe un coup de marteau sur la pointe sur la poupée pour causer 30% de dégâts PV à la cible. Puis elle doit encore frapper la poupée pour causer des dégâts. *[SPECIAL]: *HAIRPIN : Nobara dégaine 3 pointes de sa main gauche recouverts d'énergie occulte bleue puis elle lance les 3 pointes en direction de l'adversaire à grande vitesse couvrant 1m de diamètre, et si l'adversaire manque d'esquiver et se fait toucher par les pointes (ou si des pointes sont déjà enfoncées dans sa chair), alors une fois les pointes enfoncées dans son corps Nobara claque ses doigts de la main droite puis les pointes dans le corps de l'adversaire grossissent déchirant complètement l'adversaire de l'intérieur et causant énormément de dégâts (70%).",
+  "infos": [
+    "Nobara Kugisaki est une exorciste de Jujutsu Kaisen maniant le Sort de la Poupée Vauban avec un marteau, une poupée de paille et des pointes chargés d'énergie occulte. Un adversaire de force 3 à plus peut encaisser sa résonance mais continuer le combat sans flancher en tolérant la douleur tout en pouvant perdre des PV. *PROJECTILE: Avec son petit marteau en main, Nobara peut frapper l'adversaire à close distance (portée 50cm), sortir une pointe qu'elle frappe avec le marteau pour envoyer sur l'adversaire comme projectile, 3 max ; si une pointe touche l'adversaire, elle s'enfonce déjà dans sa chair, ce qui lui permet d'utiliser immédiatement Hairpin en claquant des doigts ou même de récupérer cette pointe avec le sang de l'adversaire pour la lier sur la poupée et utiliser Résonance."
+  ]
+}, 
+ {
+  "name": "Gojo",
+  "grade": "Silver",
+  "rarete": "Legends",
+  "category": "S",
+  "univers": "Jujutsu Kaisen",
+  "images": ["https://files.catbox.moe/gojo1.jpg"],
+  "card": "https://files.catbox.moe/gojo2.jpg",
+  "Price": "80NC",
+  "specs": {
+    "force": 2,
+    "speed": 1,
+    "attacks": 3
+  },
+  "Moves": "[BASIC]: *CURSED ENERGY FISTS : L'utilisateur recouvre ses poings ou son poing d'énergie occulte, ce qui augmente sa puissance de frappe physique à close distance (portée 50cm) en causant des dégâts supplémentaires de 20% au lieu de 10% ; cela reste actif pendant 2 tours. *LIMITLESS : Gojo active une barrière spatiale autour de lui ralentissant à l'infini tout ce qui s'approche avec vitesse, faisant que les coups, attaques lancées et projectiles s'arrêtent devant lui sans causer de dégâts ; seules les attaques pouvant affecter l'espace peuvent l'atteindre (ou le prolongement de territoire). Elle protège contre les attaques et projectiles, mais pour attaquer, toucher son adversaire, recharger de l'énergie ou lancer un sort, il doit désactiver cette barrière qui dure 2 tours. *RED (ROUGE) : Gojo vise son adversaire du doigt en chargeant une sphère rouge puis il tire la sphère rouge sur l'adversaire (couvrant 50cm de diamètre), causant de gros dégâts à l'adversaire au contact plus une explosion le repoussant au loin sur 20m max. *[SPECIAL]: *BLUE (BLEU) : Gojo tend sa main vers la cible en chargeant une sphère bleue puis il lâche la sphère bleue sur la cible, attirant tout ce qui se trouve dans un rayon de 5m autour d'elle grâce à une énorme force d'attraction gravitationnelle qui compresse tout ce qui s'y trouve ; Gojo peut aussi l'envoyer dans une zone précise pour tout attirer vers la sphère et écraser sous l'effet de la gravité. *SPACE DASH : Gojo joint ses deux mains puis se téléporte immédiatement vers un autre endroit dans sa portée de 30m max. *[ULTIME]: *HOLLOW PURPLE : Gojo tend sa main vers la cible avec deux doigts, manifeste une petite sphère bleue et une petite sphère rouge, puis les deux sphères fusionnent pour donner une grosse sphère violette de 5m de diamètre qui fonce sur l'adversaire, désintégrant tout sur son passage et la cible au contact en créant une grande explosion d'énergie occulte violette. *DOMAINE EXPANSION: UNLIMITED VOID : Gojo fait un mudra d'une seule main avec ses yeux qui brillent puis répand son territoire sur toute sa portée de 10m ; une fois l'adversaire pris par le territoire de Gojo, il devient incapable de bouger et reste figé pendant 1 tour complètement à la merci de Gojo, puis après il devient incapable d'utiliser ses attaques à cause des dommages sur le cerveau, suivi d'un burn-out d'1 tour sans sorts pour Gojo.",
+  "infos": [
+    "Satoru Gojo est l'exorciste le plus puissant de Jujutsu Kaisen, détenteur du Sixième Œil et du Sort de l'Infini. *SIXIÈME ŒIL : Grâce à son Sixième Œil, Gojo récupère automatiquement +20% d'énergie après avoir utilisé un sort et passé 1 tour sans rien faire comme action. *RÉGÉNÉRATION : Il peut utiliser le sort d'inversion pour régénérer immédiatement les membres coupés de son corps et soigner ses blessures (mais pas la décapitation ni si son corps est séparé en deux), ce qui coûte 10% d'énergie. *PROJECTILES : Il peut tendre sa main vers la cible ou pointer du doigt puis envoyer une onde d'énergie occulte comme projectile."
+  ]
+},
+
 
   
 ];
