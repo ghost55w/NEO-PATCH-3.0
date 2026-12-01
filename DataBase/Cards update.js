@@ -659,6 +659,44 @@ const cards = [
     "Satoru Gojo est l'exorciste le plus puissant de Jujutsu Kaisen, détenteur du Sixième Œil et du Sort de l'Infini. *SIXIÈME ŒIL : Grâce à son Sixième Œil, Gojo récupère automatiquement +20% d'énergie après avoir utilisé un sort et passé 1 tour sans rien faire comme action. *RÉGÉNÉRATION : Il peut utiliser le sort d'inversion pour régénérer immédiatement les membres coupés de son corps et soigner ses blessures (mais pas la décapitation ni si son corps est séparé en deux), ce qui coûte 10% d'énergie. *PROJECTILES : Il peut tendre sa main vers la cible ou pointer du doigt puis envoyer une onde d'énergie occulte comme projectile."
   ]
 },
+{
+  "name": "Nanami",
+  "grade": "Bronze",
+  "rarete": "Sparking",
+  "category": "S-",
+  "univers": "Jujutsu Kaisen",
+  "images": ["https://files.catbox.moe/nanami1.jpg"],
+  "card": "https://files.catbox.moe/nanami2.jpg",
+  "Price": "100k",
+  "specs": {
+    "force": 1,
+    "speed": 1,
+    "attacks": 1
+  },
+  "Moves": "[BASIC]: *CURSED ENERGY FISTS : L'utilisateur recouvre ses poings ou son poing d'énergie occulte, ce qui augmente sa puissance de frappe physique à close distance (portée 50cm) en causant des dégâts supplémentaires de 20% au lieu de 10% ; cela reste actif pendant 2 tours. *[SPECIAL]: *BLACK FLASH : Nanami frappe son adversaire d'un coup de poing droit ou gauche recouvert d'énergie occulte à close distance, portée 50cm, déclenchant un rayon noir au contact qui inflige 30% de dégâts à l'adversaire. Après avoir réussi un rayon noir à cause de l'état de flow l'utilisateur a un boost sur sa vitesse de combat qui augmente de +1, donc à S et la consommation d'énergie de toutes ses prochaines attaques est réduite de moitié jusqu'à la fin du combat, tandis que les Black Flash suivants n'accordent plus ce boost et infligent uniquement les dégâts. Le black flash permets aussi de récupérer ses sorts bloqués après un burnout suite à une extension de territoire. *RATIO TECHNIQUE : Nanami recouvre son arme (ou sa lame émoussée) d'énergie occulte bleue en frappant la cible à close distance (portée 70cm avec son arme), activant sa technique du Ratio (7:3) ; au contact, une ligne de mesure se forme et coupe l'endroit visé symétriquement pour couper en symétriquement l'adversaire en deux parts, et seuls les personnages possédant une vitesse de déplacement supérieure peuvent tenter d'esquiver après le passage de la ligne.",
+  "infos": [
+    "Kento Nanami est un exorciste de grade 1 de Jujutsu Kaisen réputé pour son sang-froid, sa rigueur tactique et sa maîtrise de la technique du Ratio ainsi que du Black Flash. Il excelle au corps-à-corps en combinant poings chargés d'énergie occulte, frappes chirurgicales et rayon noir. *ARME : Un couteau avec une lame émoussée de 20cm, donc il a une portée de 70cm pour ses frappes."
+  ]
+},
+{
+  "name": "Mahito",
+  "grade": "Bronze",
+  "rarete": "Legends",
+  "category": "S+",
+  "univers": "Jujutsu Kaisen",
+  "images": ["https://files.catbox.moe/mahito1.jpg"],
+  "card": "https://files.catbox.moe/mahito2.jpg",
+  "Price": "400k",
+  "specs": {
+    "force": 1,
+    "speed": 1,
+    "attacks": 1
+  },
+  "Moves": "[BASIC]: *CURSED ENERGY FISTS : L'utilisateur recouvre ses poings ou son poing d'énergie occulte, ce qui augmente sa puissance de frappe physique à close distance (portée 50cm) en causant des dégâts supplémentaires de 20% au lieu de 10% ; cela reste actif pendant 2 tours. *SOUL TRANSFORMATION : Mahito peut se transformer ou transformer son corps où une partie en tout ce qu'il veut pour 10% d'énergie. *TRANSFIGURED HUMANS : Mahito crache de sa bouche 2 cocons maximum qu'il peut modeler en des créatures de 2m max humanoïdes avec des lames ou des mains ou autres pour combattre en soutien ; ces créatures ne peuvent que frapper l'adversaire comme seule action, un coup puissant d'un adversaire de force 2 à plus peut les détruire, consommation de 10% d'énergie pour une créature. *[SPECIAL]: *IDLE TRANSFIGURATION : Mahito recouvre sa main d'énergie occulte violette d'une seule main et il touche son adversaire à close distance (portée 50cm) ; après le contact sa technique s'active et il peut simplement transformer l'adversaire en une créature ou le faire exploser ce qui met fin au combat ; seuls des adversaires plus forts que Mahito peuvent résister avec un dégagement d'énergie ce qui leurs coûtera 30% d'énergie. L'énergie est déduite de Mahito seulement après l'activation de la technique. *BODY REPEL : Mahito crache un cocon qu'il modèle de ses deux mains jointes ensuite en tendant vers l'adversaire lui envoyant une grosse créature d'âmes d'humains fusionnées de 3m de diamètre pouvant prendre la forme d'une grosse boule de 2m à épines jusqu'à 8m max, un train d'âme de 3m qui poursuit l'adversaire sur 10m max pour le dévorer bouche ouverte où plusieurs créatures comme des serpents qui foncent sur la cible couvrant 3m. *BLACK FLASH : Mahito frappe son adversaire d'un coup de poing droit ou gauche recouvert d'énergie occulte violette à close distance, portée 50cm, déclenchant un rayon noir au contact qui inflige 30% de dégâts à l'adversaire. Après avoir réussi un rayon noir à cause de l'état de flow l'utilisateur a un boost sur sa vitesse de combat qui augmente de +1, donc à S- silver et la consommation d'énergie de toutes ses prochaines attaques est réduite de moitié jusqu'à la fin du combat, tandis que les Black Flash suivants n'accordent plus ce boost et infligent uniquement les dégâts. Le black flash permets aussi de récupérer ses sorts bloqués après un burnout suite à une extension de territoire. *[ULTIME]: *DOMAIN EXPANSION: SELF INCARNATION OF PERFECTION : Mahito fait un mudra des deux mains et des mains se manifestent dans sa bouche ouverte répandant son territoire sur sa portée de 10m en sphère fermée, ce qui fait que dans le domaine il peut transformer un adversaire sans le toucher seulement en joignant ses mains.",
+  "infos": [
+    "Mahito est un fléau spécial de Jujutsu Kaisen doté de la Métamorphose Céleste (Idle Transfiguration) et d'une grande polyvalence en combat rapproché et à moyenne distance. *TRANSFORMATION : Mahito commence à grossir et devenir difforme puis rétrécit pour devenir un monstre avec une longue queue de 1m et la capacité de sortir une lames tranchante de 50cm de son avant-bras ; sous cette forme Mahito passe au niveau Silver S- avec une force 2 et son corps devient solide et invulnérable aux coups normaux ne visant pas le visage des adversaires de force inférieure à 2, mais les adversaires de force 2 causent moitié de dégâts sur les coups donc 5% au lieu de 10%. *REGENERATION: étant un fléau il peut régénérer instantanément les membres coupés, les blessures et même la tête après décapitation."
+  ]
+}, 
 
 
   
