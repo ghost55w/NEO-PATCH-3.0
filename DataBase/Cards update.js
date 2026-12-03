@@ -697,6 +697,83 @@ const cards = [
     "Mahito est un fléau spécial de Jujutsu Kaisen doté de la Métamorphose Céleste (Idle Transfiguration) et d'une grande polyvalence en combat rapproché et à moyenne distance. *TRANSFORMATION : Mahito commence à grossir et devenir difforme puis rétrécit pour devenir un monstre avec une longue queue de 1m et la capacité de sortir une lames tranchante de 50cm de son avant-bras ; sous cette forme Mahito passe au niveau Silver S- avec une force 2 et son corps devient solide et invulnérable aux coups normaux ne visant pas le visage des adversaires de force inférieure à 2, mais les adversaires de force 2 causent moitié de dégâts sur les coups donc 5% au lieu de 10%. *REGENERATION: étant un fléau il peut régénérer instantanément les membres coupés, les blessures et même la tête après décapitation."
   ]
 }, 
+{
+  "name": "Hanami",
+  "grade": "Bronze",
+  "rarete": "Sparking",
+  "category": "S",
+  "univers": "Jujutsu Kaisen",
+  "images": ["https://files.catbox.moe/hanami1.jpg"],
+  "card": "https://files.catbox.moe/hanami2.jpg",
+  "Price": "200k",
+  "specs": {
+    "force": 2,
+    "speed": 1,
+    "attacks": 1
+  },
+  "Moves": "[BASIC]: *CURSED ENERGY FISTS : L'utilisateur recouvre ses poings ou son poing d'énergie occulte, ce qui augmente sa puissance de frappe physique à close distance (portée 50cm) en causant des dégâts supplémentaires de 20% au lieu de 10% ; cela reste actif pendant 2 tours. *BOULES DE BOIS ÉPINES : Hanami manifeste des boules de bois dans sa main qu'elle lance sur la cible puis quand les boules sont proches de la cible elles explosent devenant grandes avec des épines qui empalent l'adversaire sur 3m de rayon. *LANCE DE BOIS : Hanami tends sa main formant un noyau qui se modèle comme une longue lance de bois pointue de 2m de long qu'elle lance sur la cible pour le transpercer. *[SPECIAL]: *FLOWERS FIELD : Hanami fait un mouvement vertical de la main puis un jardin de fleurs sort du sol au dessous de l'adversaire sur 3m de rayon avec des gros piques de bois de 5m de haut qui sortent du sol pour empaler violemment l'adversaire. *ROOT : Hanami pose sa paume sur le sol qui devient instable autour d'elle puis sort une racine géante pointue de 3m de diamètre qui fonce sur l'adversaire couvrant jusqu'à 10m pour l'empaler d'un coup et le transpercer ; Hanami peut aussi monter sur la racine et se déplacer avec. *BOURGEONS MAUDITS : Hanami avec sa deuxième main dévoilée tends sa main vers la cible et de longues lianes sortent du bourgeon sur son épaule couvrant 3m de diamètre pour foncer sur la cible jusqu'à 10m max de portée, au bout des lianes il y a des bourgeons à dents qui viennent mordre violemment l'adversaire sur le corps lui causant de graves blessures *[ULTIME]: *GIANT ROOT : Hanami pose sa main au sol qui commence à trembler puis des racines géantes jaillissent autour d'elle formant une seule racine géante fonçant sur la cible en pique couvrant 10m de diamètre et Hanami elle-même peut monter sur la racine, mais la vitesse de la racine géante est argent.",
+  "infos": [
+    "Hanami est un fléau spécial de Jujutsu Kaisen lié à la nature et aux forêts, capable de manipuler des racines géantes, des bourgeons maudits et des attaques de bois à moyenne et longue portée tout en restant redoutable au corps-à-corps. *REGENERATION: étant un fléau il peut régénérer instantanément les membres coupés, les blessures et même la tête après décapitation. *AMPLIFICATION DE DOMAINE : prolongement de territoire, l'utilisateur recouvre ses mains où son poing d'énergie occulte pour 10% d'énergie, puis frappe où touche son adversaire neutralisant les techniques occultes défensives actives au contact. Comme l'infini, limitless de Gojo"
+  ]
+},
+{
+  "name": "Jogo",
+  "grade": "Silver",
+  "rarete": "Ultra",
+  "category": "S-",
+  "univers": "Jujutsu Kaisen",
+  "images": ["https://files.catbox.moe/jogo1.jpg"],
+  "card": "https://files.catbox.moe/jogo2.jpg",
+  "Price": "500k",
+  "specs": {
+    "force": 1,
+    "speed": 1,
+    "attacks": 2
+  },
+  "Moves": "[BASIC]: *CURSED ENERGY FISTS : L'utilisateur recouvre ses poings ou son poing d'énergie occulte, ce qui augmente sa puissance de frappe physique à close distance (portée 50cm) en causant des dégâts supplémentaires de 20% au lieu de 10% ; cela reste actif pendant 2 tours. *DISASTER FLAMES : La technique occulte de Jogo, il lui suffit de tendre sa paume recouverte d'énergie occulte violette vers la cible puis la cible prend feu si elle reste sur place ou vient dans la direction de la main ; les personnages plus forts que Jogo prendront des dégâts de brûlures réduits de 30%. *EMBER INSECTS : Le volcan sur le crâne de Jogo sort des insectes en grand nombre puis ils foncent sur la cible couvrant 3m de diamètre puis au contact ou proche de la cible ils émettent un son avant d'exploser sur 5m de rayon max et causer des dégâts considérables à la cible. *[SPECIAL]: *FIRE RIFFLES : Jogo tends ses deux mains vers la cible chargeant des boules de feu dans ses paumes puis tire des rafales comme des balles sur la cible couvrant 1m de diamètre pour la brûler au contact. *HEAD CANON : Le crâne de Jogo devient lumineux puis il vise son adversaire relâchant un puissant laser de feu de 3m de diamètre ravageant tout sur son passage. *[ULTIME]: *SUPREME ART: METEOR : Jogo mains jointes formant une grosse boule de feu au-dessus de lui qui devient géante de 20m avant de tomber sur l'arène créant une grosse explosion et brûlant tout sur son passage sur 20m de rayon, mais la vitesse de la météorite de feu est silver donc descend à vitesse moyenne et explosera sur 100m environ. *DOMAIN EXPANSION: COFFIN OF THE IRON MOUNTAIN : Jogo fait un mudra des deux mains puis répand son domaine sur toute sa portée 10m en fermant sa barrière donc pas moyen de quitter, l'adversaire se retrouve piégé dans un volcan où toutes les attaques lancées par jogo vont toucher la cible obligatoirement et les attaques lancées à l'intérieur d'un territoire ne coûtent rien énergie pendant 2 tours, mais après il y'a un burnout donc après que le territoire s'arrête on ne plus utiliser ses techniques pendant 2 tours.",
+  "infos": [
+    "Jogo est un fléau spécial de Jujutsu Kaisen lié au feu et aux volcans, doté d'une puissance de destruction massive à moyenne et longue portée ainsi que d'une grande vitesse. *REGENERATION: étant un fléau il peut régénérer instantanément les membres coupés, les blessures et même la tête après décapitation. *AMPLIFICATION DE DOMAINE : prolongement de territoire, l'utilisateur recouvre ses mains où son poing d'énergie occulte pour 10% d'énergie, puis frappe où touche son adversaire neutralisant les techniques occultes défensives actives au contact. Comme l'infini, limitless de Gojo (1 tour entier si l'adversaire est plus fort que Jogo)."
+  ]
+}, 
+{
+  "name": "Gojo",
+  "grade": "Silver",
+  "rarete": "Legends",
+  "category": "S",
+  "univers": "Jujutsu Kaisen",
+  "images": ["https://files.catbox.moe/gojo1.jpg"],
+  "card": "https://files.catbox.moe/gojo2.jpg",
+  "Price": "80NC",
+  "specs": {
+    "force": 2,
+    "speed": 1,
+    "attacks": 3
+  },
+  "Moves": "[BASIC]: *CURSED ENERGY FISTS : L'utilisateur recouvre ses poings ou son poing d'énergie occulte, ce qui augmente sa puissance de frappe physique à close distance (portée 50cm) en causant des dégâts supplémentaires de 20% au lieu de 10% ; cela reste actif pendant 2 tours. *LIMITLESS : Gojo active une barrière spatiale autour de lui ralentissant à l'infini tout ce qui s'approche avec vitesse, faisant que les coups, attaques lancées et projectiles s'arrêtent devant lui sans causer de dégâts ; seules les attaques pouvant affecter l'espace peuvent l'atteindre (ou le prolongement de territoire). Elle protège contre les attaques et projectiles, mais pour attaquer, toucher son adversaire, recharger de l'énergie ou lancer un sort, il doit désactiver cette barrière qui dure 2 tours. *RED (ROUGE) : Gojo vise son adversaire du doigt en chargeant une sphère rouge puis il tire la sphère rouge sur l'adversaire (couvrant 50cm de diamètre), causant de gros dégâts à l'adversaire au contact plus une explosion le repoussant au loin sur 20m max. *[SPECIAL]: *BLUE (BLEU) : Gojo tend sa main vers la cible en chargeant une sphère bleue puis il lâche la sphère bleue sur la cible, attirant tout ce qui se trouve dans un rayon de 5m autour d'elle grâce à une énorme force d'attraction gravitationnelle qui compresse tout ce qui s'y trouve ; Gojo peut aussi l'envoyer dans une zone précise pour tout attirer vers la sphère et écraser sous l'effet de la gravité. *SPACE DASH : Gojo joint ses deux mains puis se téléporte immédiatement vers un autre endroit dans sa portée de 30m max. *[ULTIME]: *HOLLOW PURPLE : Gojo tend sa main vers la cible avec deux doigts, manifeste une petite sphère bleue et une petite sphère rouge, puis les deux sphères fusionnent pour donner une grosse sphère violette de 5m de diamètre qui fonce sur l'adversaire, désintégrant tout sur son passage et la cible au contact en créant une grande explosion d'énergie occulte violette. *DOMAINE EXPANSION: UNLIMITED VOID : Gojo fait un mudra d'une seule main avec ses yeux qui brillent puis répand son territoire sur toute sa portée de 10m ; une fois l'adversaire pris par le territoire de Gojo, il devient incapable de bouger et reste figé pendant 1 tour complètement à la merci de Gojo, puis après il devient incapable d'utiliser ses attaques à cause des dommages sur le cerveau, suivi d'un burn-out d'1 tour sans sorts pour Gojo.",
+  "infos": [
+    "Satoru Gojo est l'exorciste le plus puissant de Jujutsu Kaisen, détenteur du Sixième Œil et du Sort de l'Infini. *SIXIÈME ŒIL : Grâce à son Sixième Œil, Gojo récupère automatiquement +20% d'énergie après avoir utilisé un sort et passé 1 tour sans rien faire comme action. *RÉGÉNÉRATION : Il peut utiliser le sort d'inversion pour régénérer immédiatement les membres coupés de son corps et soigner ses blessures (mais pas la décapitation ni si son corps est séparé en deux), ce qui coûte 10% d'énergie. *PROJECTILES : Il peut tendre sa main vers la cible ou pointer du doigt puis envoyer une onde d'énergie occulte comme projectile.*VOL: Gojo peut voler."
+  ]
+}, 
+{
+  "name": "Sukuna 4F",
+  "grade": "Bronze",
+  "rarete": "Legends",
+  "category": "S+",
+  "univers": "Jujutsu Kaisen",
+  "images": ["https://files.catbox.moe/sukuna4f1.jpg"],
+  "card": "https://files.catbox.moe/sukuna4f2.jpg",
+  "Price": "400k",
+  "specs": {
+    "force": 3,
+    "speed": 2,
+    "attacks": 2
+  },
+  "Moves": "[BASIC]: *CURSED ENERGY FISTS : L'utilisateur recouvre ses poings ou son poing d'énergie occulte, ce qui augmente sa puissance de frappe physique à close distance (portée 50cm) en causant des dégâts supplémentaires de 20% au lieu de 10% ; cela reste actif pendant 2 tours. *[SPECIAL]: *DISMANTLE : Sukuna tends sa main vers la cible ou fait un mouvement de main vers la cible puis il envoie une découpe invisible puissante de 2m max de long horizontale, verticale ou oblique capable de couper la cible en deux ou des membres de son corps. L'attaque est tellement rapide que si l'adversaire reste sur place il ne verra même pas venir la découpe, il ne pourra que la ressentir au dernier moment dans sa zone de sensorialité mais il sera déjà trop tard. Seul un adversaire plus rapide que l'attaque ou plus fort que Sukuna pourra esquiver. La portée de l'attaque est de 10m max et Sukuna peut envoyer plusieurs découpes couvrant 5m de diamètre tranchant en morceaux tout ce qui se trouve sur le passage. *[ULTIME]: *DOMAINE EXPANSION MALEVOLENT SHRINE - FUKUMA MIZUSHI : Sukuna fait un mudra des deux mains puis répand son territoire sur sa portée 10m avec un autel démoniaque de 3m de hauteur derrière lui avec des découpes qui tranche l'adversaire avec un effet imparable. Sukuna n'a pas de burnout après son territoire.",
+  "infos": [
+    "Ryomen Sukuna (4 doigts) est le Roi des Fléaux de Jujutsu Kaisen, doté d'une maîtrise dévastatrice des découpes tranchantes à moyenne portée et d'un territoire sans barrière sans burnout. *REGENERATION: Sukuna utilise le sort d'inversion pour se soigner, II soigne ses blessures instantanément et régénère même ses membres pour 10% d'énergie."
+  ]
+}, 
+
 
 
   
