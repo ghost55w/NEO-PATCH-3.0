@@ -451,7 +451,7 @@ const cards = [
   name: "Gyomei",
   grade: "Bronze",
   rarete: "Ultra",
-  category: "S+",
+  category: "S super",
   univers: "Demon Slayer",
   images: ["https://files.catbox.moe/sn7lcn.jpg"],
   card: "https://files.catbox.moe/k2xkbi.jpg",
@@ -773,6 +773,45 @@ const cards = [
     "Ryomen Sukuna (4 doigts) est le Roi des Fléaux de Jujutsu Kaisen, doté d'une maîtrise dévastatrice des découpes tranchantes à moyenne portée et d'un territoire sans barrière sans burnout. *REGENERATION: Sukuna utilise le sort d'inversion pour se soigner, II soigne ses blessures instantanément et régénère même ses membres pour 10% d'énergie."
   ]
 }, 
+{
+  "name": "Yuji Shibuya",
+  "grade": "Bronze",
+  "rarete": "Sparking",
+  "category": "S",
+  "univers": "Jujutsu Kaisen",
+  "images": ["https://files.catbox.moe/yuji1.jpg"],
+  "card": "https://files.catbox.moe/yuji2.jpg",
+  "Price": "200k",
+  "specs": {
+    "force": 2,
+    "speed": 1,
+    "attacks": 1
+  },
+  "Moves": "[BASIC]: *CURSED ENERGY FISTS : Une aura d'énergie occulte bleu sombre et noire se dégage de ses poings puis Yuji recouvre ses poings d'énergie occulte bleue sombre pour frapper au corps-à-corps (close distance, portée 50cm) avec une puissance augmentée causant donc 15% de dégâts pour un coup au lieu de 10%, la technique reste active 2 tours. *DIVERGENT FIST : Une aura d'énergie occulte bleu sombre et noire se dégage de ses poings puis Yuji frappe son adversaire au corps-à-corps (close distance, portée 50cm) avec un coup de poing droit où gauche recouvert d'énergie occulte bleue qui une fois bloquer où stopper par une garde créer un deuxième impact qui suit en combo avec un léger retard de 0.5s et frappe l'adversaire à l'endroit visé initialement causant un brise garde déséquilibrant l'adversaire où un deuxième impact qui frappe l'adversaire causant 10% de dégâts si l'adversaire reste surplace après le coup. *[SPECIAL]: *BLACK FLASH : Yuji frappe son adversaire d'un coup de poing droit où gauche recouvert d'énergie occulte rouge sombre à close distance, portée 50cm, déclenchant un rayon noir au contact qui inflige 30% de dégâts à l'adversaire. Après avoir réussi un rayon noir à cause de l'état de flow l'utilisateur a un boost sur sa vitesse de combat qui augmente de +1, donc à S et la consommation d'énergie de toutes ses prochaines attaques est réduite de moitié jusqu'à la fin du combat, tandis que les Black Flash suivants n'accordent plus ce boost et infligent uniquement les dégâts. Le black flash permets aussi de récupérer ses sorts bloqués après un burnout suite à une extension de territoire.",
+  "infos": [
+    "Yuji Itadori est un exorciste de Jujutsu Kaisen doté d'une durabilité et d'une force physique colossales : il peut encaisser des coups critiques et se relever sans céder, et les coups des adversaires avec une force inférieure à 2 lui cause moitié de dégâts donc 5% au lieu de 10%."
+  ]
+},
+  {
+  "name": "Aoi",
+  "grade": "Bronze",
+  "rarete": "Ultra",
+  "category": "S",
+  "univers": "Jujutsu Kaisen",
+  "images": ["https://files.catbox.moe/todo1.jpg"],
+  "card": "https://files.catbox.moe/todo2.jpg",
+  "Price": "200k",
+  "specs": {
+    "force": 2,
+    "speed": 1,
+    "attacks": 1
+  },
+  "Moves": "[BASIC]: *CURSED ENERGY FISTS : L'utilisateur recouvre ses poings ou son poing d'énergie occulte, ce qui augmente sa puissance de frappe physique à close distance (portée 50cm) en causant des dégâts supplémentaires de 20% au lieu de 10% ; cela reste actif pendant 2 tours. *[SPECIAL]: *BLACK FLASH : Todo frappe son adversaire d'un coup de poing droit où gauche recouvert d'énergie occulte rouge sombre à close distance, portée 50cm, déclenchant un rayon noir au contact qui inflige 30% de dégâts à l'adversaire. Après avoir réussi un rayon noir à cause de l'état de flow l'utilisateur a un boost sur sa vitesse de combat qui augmente de +1, donc à S+ et la consommation d'énergie de toutes ses prochaines attaques est réduite de moitié jusqu'à la fin du combat, tandis que les Black Flash suivants n'accordent plus ce boost et infligent uniquement les dégâts. Le black flash permets aussi de récupérer ses sorts bloqués après un burnout suite à une extension de territoire. *BOOGIE WOOGIE : Todo claque ses mains puis permute instantanément sa position avec celle de sa cible ou d'un autre objet/allié où un adversaire dans sa portée de 10m.",
+  "infos": [
+    "Aoi Todo est un exorciste de grade 1 de Jujutsu Kaisen doté d'une force physique colossale, d'un QI de combat exceptionnel et de la technique Boogie Woogie permettant des permutations instantanées en plein combat."
+  ]
+},
+
 
 
 
