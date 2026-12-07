@@ -811,6 +811,45 @@ const cards = [
     "Aoi Todo est un exorciste de grade 1 de Jujutsu Kaisen doté d'une force physique colossale, d'un QI de combat exceptionnel et de la technique Boogie Woogie permettant des permutations instantanées en plein combat."
   ]
 },
+{
+  "name": "Toge",
+  "grade": "Bronze",
+  "rarete": "Sparking",
+  "category": "S-",
+  "univers": "Jujutsu Kaisen",
+  "images": ["https://files.catbox.moe/toge1.jpg"],
+  "card": "https://files.catbox.moe/toge2.jpg",
+  "Price": "100k",
+  "specs": {
+    "force": 1,
+    "speed": 1,
+    "attacks": 1
+  },
+  "Moves": "[BASIC]: *DON'T MOVE : le col baissé puis il prononce « Ne bouge pas » (Don't move) en projetant son énergie occulte sur la cible, la figeant sur place pendant 1 tour. *BLAST AWAY : le col baissé, puis il prononce « Écrase-toi » ou « Dégage » (Blast away) avec une forte pression d'énergie occulte, projetant violemment l'adversaire en arrière sur 10m ; face à un adversaire plus fort que Toge, la résistance réduit la vitesse de projection. *[SPECIAL]: *CANCEL : le col baissé, Toge prononce Cancel pour annuler l'action en cours et interrompre une attaque ou une préparation adverse ; cela n'affecte pas une attaque déjà lancée. *SLEEP : le col baissé, Toge prononce « Dors » (Sleep), plongeant l'adversaire dans le sommeil immédiatement pendant 1 tour. *[ULTIME]: *EXPLODE : le col baissé avec une grosse quantité d'énergie occulte autour de son corps, il prononce une commande d'explosion surpuissante (« Explose » / « Éclate-toi »), faisant gonfler puis exploser l'adversaire. La puissance de cette commande fait que Toge perds 10% de stamina sur un adversaire equal et 20% de stamina sur un adversaire plus fort que lui.",
+  "infos": [
+    "Toge doit d'abord baisser son col pour utiliser la commande qu'il veut. Toge doit récupérer après avoir utilisé une commande, enchaîner 2 commandes consécutives lui fait perdre 20% de stamina, donc il doit attendre un tour pour faire une nouvelle commande. Pour résister au discours, l'adversaire doit concentrer/brûler de l'énergie ou casser la préparation et la prononciation (se boucher les oreilles ne suffit pas) ce qui coûte le même nombre d'énergie que la commande et si l'adversaire est plus fort que toge c'est moitié coût d'énergie pour y résister. La portée de ses commandes est de 20m de rayon. Après que l'adversaire equal à toge résiste à une commande il a un retard de 1s de réaction à la prochaine action vers lui et si l'adversaire est plus fort que toge c'est un retard de 0.5s."
+  ]
+}, 
+  {
+  "name": "Panda",
+  "grade": "Argent",
+  "rarete": "Sparking",
+  "category": "A",
+  "univers": "Jujutsu Kaisen",
+  "images": ["https://files.catbox.moe/panda1.jpg"],
+  "card": "https://files.catbox.moe/panda2.jpg",
+  "Price": "100k",
+  "specs": {
+    "force": 2,
+    "speed": 1,
+    "attacks": 1
+  },
+  "Moves": "[BASIC]: *CURSED ENERGY FISTS : L'utilisateur recouvre ses poings ou son poing d'énergie occulte, ce qui augmente sa puissance de frappe physique à close distance (portée 50cm) en causant des dégâts supplémentaires de 20% au lieu de 10% ; cela reste actif pendant 2 tours. *[SPECIAL]: *GORILLA RUSH : Panda se mets en position d'attaque chargeant une grosse quantité d'énergie puis il fonce sur l'adversaire sur 5m max passant en mode gorilla pour percuter violemment son adversaire et l'envoyer valser a 10m max, il couvre 2m de diamètre.",
+  "infos": [
+    "Panda possède plusieurs noyaux d'énergie occulte : sa forme normale offre un bon équilibre et sa forme Gorille maximise la force brute au détriment d'une plus grande dépense de Stamina. *ÉVEIL: Panda dégage une énorme quantité d'énergie occulte puis se transforme en mode Gorilla, une forme monstrueuse aux yeux violet,des muscles et un boost du niveau de combat à S, une force à 2. Dans cette forme sa résistance augmente ce qui fait que les coups des adversaires equal où moins forts que lui ne cause que moitié des dégâts. TAILLE: Panda fait 2m de haut, un diamètre corporel de 1m et des bras qui ont une portée de 1m de long, mais il ne frappe jamais avec ses pieds."
+  ]
+}, 
+
 
 
 
