@@ -129,21 +129,20 @@ async function message_upsert(m, ovl) {
             .trim();
 
         //==========================================================
-        // 🏠 CHAT
-        //==========================================================
-
-        const ms_org = ms.key.remoteJid;
-
-        if (!ms_org) {
-            return;
-        }
-
-        //==========================================================
         // 🤖 JID BOT
         //==========================================================
 
         const id_Bot = decodeJid(ovl.user.id);
         const id_Bot_N = id_Bot.split("@")[0];
+
+        //==========================================================
+        // 🏠 CHAT
+        //==========================================================
+
+        const ms_org =
+      (ms.key.remoteJidAlt || ms.key.remoteJid) === decodeJid(ovl.user.lid)
+        ? id_Bot
+        : (ms.key.remoteJidAlt || ms.key.remoteJid);
 
         //==========================================================
         // 👥 GROUPE
@@ -155,6 +154,13 @@ async function message_upsert(m, ovl) {
             ? await ovl.groupMetadata(ms_org)
             : {};
 
+        if (infos_Groupe.participants) {
+  infos_Groupe.participants = infos_Groupe.participants.map(p => ({
+    ...p,
+    jid: p.phoneNumber
+  }));
+        }
+        
         const nom_Groupe = infos_Groupe.subject || "";
 
         const mbre_membre = verif_Groupe
@@ -178,60 +184,30 @@ async function message_upsert(m, ovl) {
                 ?.contextInfo
                 ?.quotedMessage;
 
-        const auteur_Msg_Repondu = await getJid(
-            decodeJid(
-                ms.message
-                    ?.extendedTextMessage
-                    ?.contextInfo
-                    ?.participant
-            ),
-            ms_org,
-            ovl
-        );
+        const auteur_Msg_Repondu =
+      participantQuoted == decodeJid(ovl.user.lid)
+        ? id_Bot
+        : await getJid(decodeJid(participantQuoted), ms_org, ovl)
 
         //==========================================================
         // 👤 MENTIONS
         //==========================================================
 
-        const mentionnes =
-            ms.message?.[mtype]
-                ?.contextInfo
-                ?.mentionedJid || [];
-
-        const mention_JID = await Promise.all(
-            mentionnes.map(lid =>
-                getJid(lid, ms_org, ovl)
-            )
-        );
+        const mentionnes = ms.message?.[mtype]?.contextInfo?.mentionedJid || [];
+    const mention_JID = await Promise.all(
+      mentionnes.map(j => getJid(j, ms_org, ovl))
+    );
 
         //==========================================================
         // 👤 AUTEUR RÉEL DU MESSAGE
         //==========================================================
 
-        let auteur_Message;
+        const auteur_Message = verif_Groupe
+      ? await getJid(decodeJid(ms.key.participantAlt || ms.key.participant), ms_org, ovl)
+      : ms.key.fromMe
+        ? id_Bot
+        : decodeJid(ms.key.remoteJidAlt || ms.key.participantAlt || ms.key.participant || ms.key.senderPn || ms.key.remoteJid);
 
-        if (ms.key.fromMe) {
-            auteur_Message = id_Bot;
-        } else if (verif_Groupe) {
-            auteur_Message = await getJid(
-                decodeJid(ms.key.participant),
-                ms_org,
-                ovl
-            );
-        } else {
-            auteur_Message = decodeJid(ms.key.remoteJid);
-        }
-
-        //==========================================================
-        // 🛡️ FALLBACK AUTEUR
-        //==========================================================
-
-        if (!auteur_Message) {
-            auteur_Message = decodeJid(
-                ms.key.participant ||
-                ms.key.remoteJid
-            );
-        }
 
         const nom_Auteur_Message = ms.pushName;
 
