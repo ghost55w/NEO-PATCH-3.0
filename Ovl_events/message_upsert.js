@@ -179,10 +179,9 @@ async function message_upsert(m, ovl) {
         // 💬 MESSAGE CITÉ
         //==========================================================
 
-        const msg_Repondu =
-            ms.message?.[mtype]
-                ?.contextInfo
-                ?.quotedMessage;
+        const msg_Repondu = ms.message?.[mtype]?.contextInfo?.quotedMessage;
+        const quote = ms.message?.[mtype]?.contextInfo;
+        const participantQuoted = ms.message?.[mtype]?.contextInfo?.participant;
 
         const auteur_Msg_Repondu =
       participantQuoted == decodeJid(ovl.user.lid)
