@@ -849,6 +849,105 @@ const cards = [
     "Panda possède plusieurs noyaux d'énergie occulte : sa forme normale offre un bon équilibre et sa forme Gorille maximise la force brute au détriment d'une plus grande dépense de Stamina. *ÉVEIL: Panda dégage une énorme quantité d'énergie occulte puis se transforme en mode Gorilla, une forme monstrueuse aux yeux violet,des muscles et un boost du niveau de combat à S, une force à 2. Dans cette forme sa résistance augmente ce qui fait que les coups des adversaires equal où moins forts que lui ne cause que moitié des dégâts. TAILLE: Panda fait 2m de haut, un diamètre corporel de 1m et des bras qui ont une portée de 1m de long, mais il ne frappe jamais avec ses pieds."
   ]
 }, 
+{
+  "name": "Maki",
+  "grade": "Bronze",
+  "rarete": "Ultra",
+  "category": "S",
+  "univers": "Jujutsu Kaisen",
+  "images": ["https://files.catbox.moe/maki1.jpg"],
+  "card": "https://files.catbox.moe/maki2.jpg",
+  "Price": "200k",
+  "specs": {
+    "force": 2,
+    "speed": 1,
+    "attacks": 1
+  },
+  "Moves": "*[BOOST]: *PROUESSES PHYSIQUES : Maki réalise une action de blocage transcendant sa capacité physique de base (par exemple bloquer un coup de Force 3, soit un niveau supérieur au sien) sans subir les effets de répulsion ou de brise-garde. Elle peut aussi en une action annuler l'effet de retard d'un coup plus rapide qu'elle pour réagir, par exemple dévier ou saisir un coup d'un adversaire plus fort qu'elle (jusqu'à S+) sans perdre de Stamina (limite : 1/3, utilisable 1 fois après 2 tours).",
+  "infos": [
+    "Maki est une exorciste de l'école de Tokyo en 3e année. Elle ne peut pas utiliser de l'énergie occulte à cause de sa restriction céleste, mais en échange elle obtient une force physique immense et des réflexes surhumains. *ARME: Le joueur peut faire un choix entre l'utilisation d'un katana de 1m, une lance de 2m où un nunchaku de 2m max de portée avec une chaîne entre les bâtons."
+  ]
+},
+  {
+  "name": "Miwa",
+  "grade": "Bronze",
+  "rarete": "Sparking",
+  "category": "S-",
+  "univers": "Jujutsu Kaisen",
+  "images": ["https://files.catbox.moe/miwa1.jpg"],
+  "card": "https://files.catbox.moe/miwa2.jpg",
+  "Price": "100k",
+  "specs": {
+    "force": 0,
+    "speed": 1,
+    "attacks": 1
+  },
+  "Moves": "*[BASIC] : SWORD DRAWING - Miwa recouvre son katana d'énergie occulte puis frappe un coup sec rapide et puissant (oblique ou horizontal) visant le torse ou la tête de la cible pour la décapiter. *[SPECIAL]: DOMAINE SIMPLE - FORME DÉFENSIVE: Miwa se met en position de défense tenant son katana des deux mains manifestant un cercle d'énergie occulte de 3m de rayon autour d'elle. Ce cercle dure 1 tour et lui permet d'annuler l'effet imparable d'une extension de territoire adverse, mais se brisera après un tour si l'adversaire est plus puissant qu'elle. FORME OFFENSIVE: Miwa se met en position de défense tenant son katana des deux mains puis elle répand un cercle d'énergie occulte bleue sur 5m de rayon et si l'adversaire ou des adversaires entrent à l'intérieur de ce rayon ou se trouvent dans ce rayon, ils vont subir des centaines de frappes de katanas automatiques, causant d'immenses dégâts de coupures.",
+  "infos": [
+    "Miwa est une exorciste de l'école de Kyoto centrée sur l'art de l'épée infusée d'énergie occulte et le Domaine Simple. Sa force brute physique reste modeste, mais sa rapidité d'exécution et le contrôle de zone de son Domaine Simple (3m en défense contre les effets imparables, 5m en attaque automatique) lui permettent de punir toute intrusion ou de neutraliser temporairement une extension de territoire. ARME: Katana de 1m"
+  ]
+},
+  {
+  "name": "Mai",
+  "grade": "Bronze",
+  "rarete": "Sparking",
+  "category": "S-",
+  "univers": "Jujutsu Kaisen",
+  "images": ["https://files.catbox.moe/mai1.jpg"],
+  "card": "https://files.catbox.moe/mai2.jpg",
+  "Price": "100k",
+  "specs": {
+    "force": 0,
+    "speed": 1,
+    "attacks": 1
+  },
+  "Moves": "*[BASIC] : BULLETS SHOTS - Mai charge son arme en pointant vers la cible puis elle tir 3 balles consécutives chargées d'énergie occulte sur la cible causant de gros dégâts 50% PV et des perforations sur une portée de 50m max. *[SPECIAL]: DEADLY CONSTRUCTION BULLET - Mai charge son arme en pointant vers la cible alors que son nez se mets à saigner puis elle tir une seule balle recouverte d'énergie occulte puissante et très rapide, mais cela coûte affaibli Mai, si elle le fait 2 fois de suite elle devient sonnée pendant 1 tour.",
+  "infos": [
+    "Mai est une exorciste de l'école de Kyoto spécialisée dans le combat à distance avec arme à feu et le sort de Construction. Sa faible réserve d'énergie occulte limite fortement la création de matière, ce qui l'oblige à gérer précisément ses munitions. ARME: Revolver, elle peut tirer 3 balles max en projectiles après avoir viser un adversaire stable."
+  ]
+},
+  {
+  "name": "Kamo",
+  "grade": "Bronze",
+  "rarete": "Sparking",
+  "category": "S-",
+  "univers": "Jujutsu Kaisen",
+  "images": ["https://files.catbox.moe/kamo1.jpg"],
+  "card": "https://files.catbox.moe/kamo2.jpg",
+  "Price": "100k",
+  "specs": {
+    "force": 1,
+    "speed": 1,
+    "attacks": 1
+  },
+  "Moves": "*[BASIC] : CRIMSON BINDING - Kamo dégaine une poche de sang qu'il lance sur l'adversaire puis arrivée à 1m de l'adversaire la poche explose et le sang enroule le corps de la cible couvrant 2m de diamètre prenant la forme d'une cage qui immobilise l'adversaire pendant 1 tour. *SLICING EXORCISM: kamo dégaine une poche de sang qui explose sur sa main puis le sang prends la forme d'un disque tranchant de 1m de diamètre et 10cm d'épaisseur qu'il lance sur l'adversaire horizontalement pour le couper en deux au niveau de la taille où la tête pour le décapiter. *[SPECIAL]: FLOWING RED SCALE - Kamo ouvre son œil droit manifestant une marque rouge autour puis il se déplace à une vitesse décuplée pour prendre son adversaire de vitesse sur 5m de portée, l'effet de surprise fait que l'adversaire l'adversaire aura forcément un retard de 1s donc ne pourra que bloquer où esquiver le prochain coup enchaîné de kamo. *PIERCING BLOOD: Kamo lance une poche de sang qui éclate alors qu'il pointe les deux mains jointes vers la cible concentrant une boule de sang devant lui puis il tir un laser de sang fin, très rapide qui transperce la cible, il peut aussi l'utiliser pour trancher la cible. Le laser de sang a une portée de 20m et dure 1 tour.",
+  "infos": [
+    "Noritoshi Kamo est un élève de l'école de Kyoto et héritier du clan Kamo, maîtrisant la Manipulation du Sang ainsi que le tir à l'arc. ARME: Arc en bois de 1m dans son dos qu'il dégaine pour viser sa cible puis tirer 3 flèches max en projectiles."
+  ]
+},
+ {
+  "name": "Mechamaru",
+  "grade": "Bronze",
+  "rarete": "Sparking",
+  "category": "S-",
+  "univers": "Jujutsu Kaisen",
+  "images": ["https://files.catbox.moe/mechamaru1.jpg"],
+  "card": "https://files.catbox.moe/mechamaru2.jpg",
+  "Price": "100k",
+  "specs": {
+    "force": 1,
+    "speed": 1,
+    "attacks": 2
+  },
+  "Moves": "*[BASIC]: CURSED ENERGY FISTS: l'utilisateur recouvre son poing où ses poings d'énergie occulte ce qui augmente sa puissance de frappe à close distance (portée 50cm) causant des dégâts supplémentaires 20% au lieu de 10% de pv active pendant 2 tours. *LANCE PERÇANTE: Mechamaru pointe vers l'adversaire avec sa main puis un mechamaru robot atterrit à ses côtés pour ensuite foncer à grande vitesse sur l'adversaire avec sa main tendue vers l'adversaire pour l'empailler avec une lance pointue de 1m de diamètre tournante. *[SPECIAL]: DOMAINE SIMPLE: Mechamaru se mets en position accroupie manifestant une sphère d'énergie occulte de 5m de rayon autour de lui. Cette sphère annule l'effet imparable des extensions de territoire, donc les attaques lancées dans le territoire de l'adversaire peuvent désormais être esquivées pendant 2 tours. *OFFENSIVE: si l'adversaire se trouve dans ce rayon de 5m alors son âme se retrouve frappée par l'énergie de mechamaru transmise ce qui empêche à l'adversaire d'utiliser son énergie pendant 2 tours, donc bloque les attaques avec de l'énergie. *EXPLOSIVE CLAWS: Mechamaru pointe vers la cible avec sa main puis un mechamaru robot atterri à ses côtés pointant vers l'adversaire avec sa main qui fait surgir des lames de ses 5 doigts qu'il tir sur l'adversaire couvrant 2m de diamètre, au contact les lames expose au contact de l'adversaire. *[ULTIME]: Mechamaru pointe vers la cible avec sa main dégageant une immense quantité d'énergie occulte puis une explosion surgit du sol faisant émerger un mech géant de 30m qui pointe la main vers l'adversaire chargeant un canon d'énergie occulte de 10m de diamètre à puissance max d'une vie pour atomiser complètement l'adversaire au contact.",
+  "infos": [
+    "Kokichi Muta alias Mechamaru est un élève de l'école de Kyoto utilisant la Manipulation des Marionnettes et une immense réserve d'énergie occulte liée à sa restriction céleste."
+  ]
+}, 
+ 
+
+
+
 
 
 
