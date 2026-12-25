@@ -792,7 +792,7 @@ const cards = [
     "Yuji Itadori est un exorciste de Jujutsu Kaisen doté d'une durabilité et d'une force physique colossales : il peut encaisser des coups critiques et se relever sans céder, et les coups des adversaires avec une force inférieure à 2 lui cause moitié de dégâts donc 5% au lieu de 10%."
   ]
 },
-  {
+{
   "name": "Aoi",
   "grade": "Bronze",
   "rarete": "Ultra",
@@ -810,7 +810,7 @@ const cards = [
   "infos": [
     "Aoi Todo est un exorciste de grade 1 de Jujutsu Kaisen doté d'une force physique colossale, d'un QI de combat exceptionnel et de la technique Boogie Woogie permettant des permutations instantanées en plein combat."
   ]
-},
+},  
 {
   "name": "Toge",
   "grade": "Bronze",
