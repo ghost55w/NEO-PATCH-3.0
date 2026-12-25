@@ -944,7 +944,203 @@ const cards = [
     "Kokichi Muta alias Mechamaru est un élève de l'école de Kyoto utilisant la Manipulation des Marionnettes et une immense réserve d'énergie occulte liée à sa restriction céleste."
   ]
 }, 
- 
+{
+  "name": "Yuta",
+  "grade": "Bronze",
+  "rarete": "Legends",
+  "category": "S+",
+  "univers": "Jujutsu Kaisen",
+  "images": ["https://files.catbox.moe/yuta1.jpg"],
+  "card": "https://files.catbox.moe/yuta2.jpg",
+  "Price": "400k",
+  "specs": {
+    "force": 1,
+    "speed": 1,
+    "attacks": 2
+  },
+  "Moves": "*[BASIC] : *CURSED ENERGY FISTS : l'utilisateur recouvre ses poings ou son poing d'énergie occulte, ce qui augmente sa puissance de frappe physique à close distance (portée 50cm) en causant des dégâts supplémentaires de 20% au lieu de 10% ; cela reste actif pendant 2 tours. *DON'T MOVE : Des marques apparaissent sur la bouche de Yuta puis il prononce la parole « ne bouge pas » ce qui fige l'adversaire immédiatement pendant 1 tour. Pour se libérer du discours maudit, l'adversaire inférieur ou égal doit libérer la même quantité d'énergie que l'attaque donc 20% pour se libérer, mais si l'adversaire est plus fort que Yuta c'est 10% d'énergie pour se libérer avec un effet de retard de 1s pour la prochaine réaction de l'adversaire à un coup au corps à corps enchaîné. *BLAST AWAY : Des marques apparaissent sur la bouche de Yuta puis il prononce la parole qui repousse violemment son adversaire jusqu'à 20m max, si l'adversaire est plus fort que Yuta il peut résister à la répulsion en dégageant de l'énergie ça sera 10% et pour un adversaire égal ou moins fort ça sera 20% d'énergie pour résister. *[SPECIAL] : *BLACK FLASH : Yuta frappe son adversaire d'un coup de poing droit ou gauche recouvert d'énergie occulte rouge sombre à close distance, portée 50cm, déclenchant un rayon noir au contact qui inflige 30% de dégâts à l'adversaire. Après avoir réussi un rayon noir à cause de l'état de flow l'utilisateur a un boost sur sa vitesse de combat qui augmente de +1, donc à 5+ et la consommation d'énergie de toutes ses prochaines attaques est réduite de moitié jusqu'à la fin du combat, tandis que les Black Flash suivants n'accordent plus ce boost et infligent uniquement les dégâts. Le black flash permet aussi de récupérer ses sorts bloqués après un burnout suite à une extension de territoire. *[ULTIME] : *TRUE LOVE CANON : Yuta dégage une immense quantité d'énergie occulte avec un portail qui se forme derrière lui puis Rika se manifeste derrière lui chargeant une masse d'énergie violette qu'elle tire sur l'adversaire comme un canon laser puissant de 5m de diamètre détruisant tout sur son passage.",
+  "infos": [
+    "Yuta Okkotsu est un exorciste de classe spéciale de l'école de Tokyo possédant une réserve d'énergie occulte colossale. SOUTIEN : Rika. Yuta appelle Rika manifestant un portail à ses côtés puis elle se manifeste. Rika est un fléau de géant, ses mains font la taille de la silhouette, elle possède une force 3 et elle peut aider Yuta en soutien lors du combat. Une fois Rika manifestée Yuta reçoit un boost d'énergie ce qui fait que les attaques qu'il lance ne coûtent que moitié d'énergie. Rika ne disparaît que si elle reçoit une attaque. Elle peut frapper, attaquer l'adversaire et bloquer les coups des ennemis. ARME : Katana et un SORT D'INVERSION. Yuta peut utiliser le sort d'inversion sur lui-même ou sur les autres pour régénérer les blessures et les membres coupés pour 10% d'énergie."
+  ]
+},
+ {
+  "name": "Gojo",
+  "grade": "Silver",
+  "rarete": "Legends",
+  "category": "S",
+  "univers": "Jujutsu Kaisen",
+  "images": ["https://files.catbox.moe/gojo1.jpg"],
+  "card": "https://files.catbox.moe/gojo2.jpg",
+  "Price": "80NC",
+  "specs": {
+    "force": 2,
+    "speed": 2,
+    "attacks": 3
+  },
+  "Moves": "*[BASIC] : *CURSED ENERGY FISTS : l'utilisateur recouvre ses poings ou son poing d'énergie occulte, ce qui augmente sa puissance de frappe physique à close distance (portée 50cm) en causant des dégâts supplémentaires de 20% au lieu de 10% ; cela reste actif pendant 2 tours. *LIMITLESS : Gojo active une barrière spatiale autour de lui ralentissant à l'infini tout ce qui s'approche avec vitesse, faisant que les coups, attaques lancées et projectiles s'arrêtent devant lui sans causer de dégâts ; seules les attaques pouvant affecter l'espace peuvent l'atteindre (ou le prolongement de territoire). Elle protège contre les attaques et projectiles, mais pour attaquer, toucher son adversaire, recharger de l'énergie ou lancer un sort, il doit désactiver cette barrière qui dure 2 tours. *RED (ROUGE) : Gojo vise son adversaire du doigt en chargeant une sphère rouge puis il tire la sphère rouge sur l'adversaire (couvrant 50cm de diamètre), causant de gros dégâts à l'adversaire au contact plus une explosion le repoussant au loin sur 20m max. *[SPECIAL] : *BLUE (BLEU) : Gojo tend sa main vers la cible en chargeant une sphère bleue puis il lâche la sphère bleue sur la cible, attirant tout ce qui se trouve dans un rayon de 5m autour d'elle grâce à une énorme force d'attraction gravitationnelle qui compresse tout ce qui s'y trouve ; Gojo peut aussi l'envoyer dans une zone précise pour tout attirer vers la sphère et écraser sous l'effet de la gravité. *SPACE DASH : Gojo joint ses deux mains puis se téléporte immédiatement vers un autre endroit dans sa portée de 30m max. *[ULTIME] : *HOLLOW PURPLE : Gojo tend sa main vers la cible avec deux doigts, manifeste une petite sphère bleue et une petite sphère rouge, puis les deux sphères fusionnent pour donner une grosse sphère violette de 5m de diamètre qui fonce sur l'adversaire, désintégrant tout sur son passage et la cible au contact en créant une grande explosion d'énergie occulte violette. *DOMAINE EXPANSION: UNLIMITED VOID : Gojo fait un mudra d'une seule main avec ses yeux qui brillent puis répand son territoire sur toute sa portée de 10m ; une fois l'adversaire pris par le territoire de Gojo, il devient incapable de bouger et reste figé pendant 1 tour complètement à la merci de Gojo, puis après il devient incapable d'utiliser ses attaques à cause des dommages sur le cerveau, suivi d'un burn-out de 2 tours sans pouvoir utiliser ses sorts.",
+  "infos": [
+    "Satoru Gojo est l'exorciste le plus puissant de Jujutsu Kaisen, détenteur du Sixième Œil et du Sort de l'Infini. *SIX EYES : Grâce à son Sixième Œil, Gojo récupère automatiquement +20% d'énergie après avoir utilisé un sort et passé 1 tour sans rien faire comme action. *REGENERATION : Il peut utiliser le sort d'inversion pour régénérer immédiatement les membres coupés de son corps et soigner ses blessures (mais pas la décapitation ni si son corps est séparé en deux), ce qui coûte 10% d'énergie. *PROJECTILES : Il peut tendre sa main vers la cible ou pointer du doigt puis envoyer une onde d'énergie occulte comme projectile. *VOL : Gojo peut voler."
+  ]
+}, 
+  {
+  "name": "Gojo Student",
+  "grade": "Bronze",
+  "rarete": "Legends",
+  "category": "S+",
+  "univers": "Jujutsu Kaisen",
+  "images": ["https://files.catbox.moe/gojo_student1.jpg"],
+  "card": "https://files.catbox.moe/gojo_student2.jpg",
+  "Price": "450k",
+  "specs": {
+    "force": 1,
+    "speed": 2,
+    "attacks": 3
+  },
+  "Moves": "*[BASIC] : *CURSED ENERGY FISTS : l'utilisateur recouvre ses poings ou son poing d'énergie occulte, ce qui augmente sa puissance de frappe physique à close distance (portée 50cm) en causant des dégâts supplémentaires de 20% au lieu de 10% ; cela reste actif pendant 2 tours. *LIMITLESS : Gojo active une barrière spatiale autour de lui ralentissant à l'infini tout ce qui s'approche avec vitesse, faisant que les coups, attaques lancées et projectiles s'arrêtent devant lui sans causer de dégâts ; seules les attaques pouvant affecter l'espace peuvent l'atteindre (ou le prolongement de territoire). Elle protège contre les attaques et projectiles, mais pour attaquer, toucher son adversaire, recharger de l'énergie ou lancer un sort, il doit désactiver cette barrière qui dure 2 tours. *[SPECIAL] : *BLUE (BLEU) : Gojo tend sa main vers la cible en chargeant une sphère bleue puis il lâche la sphère bleue sur la cible, attirant tout ce qui se trouve dans un rayon de 5m autour d'elle grâce à une énorme force d'attraction gravitationnelle qui compresse tout ce qui s'y trouve ; Gojo peut aussi l'envoyer dans une zone précise pour tout attirer vers la sphère et écraser sous l'effet de la gravité. *[ULTIME] : *BLAZING MOVE",
+  "infos": [
+    "Satoru Gojo est l'exorciste le plus puissant de Jujutsu Kaisen, détenteur du Sixième Œil et du Sort de l'Infini. *SIXIÈME ŒIL : Grâce à son Sixième Œil, Gojo récupère automatiquement +20% d'énergie après avoir utilisé un sort et passé 1 tour sans rien faire comme action."
+  ]
+}, 
+  {
+  "name": "Geto Student",
+  "grade": "Bronze",
+  "rarete": "Sparking",
+  "category": "S",
+  "univers": "Jujutsu Kaisen",
+  "images": ["https://files.catbox.moe/geto_student1.jpg"],
+  "card": "https://files.catbox.moe/geto_student2.jpg",
+  "Price": "200k",
+  "specs": {
+    "force": 1,
+    "speed": 1,
+    "attacks": 1
+  },
+  "Moves": "*[BASIC] : *CURSED ENERGY FISTS : l'utilisateur recouvre ses poings ou son poing d'énergie occulte, ce qui augmente sa puissance de frappe physique à close distance (portée 50cm) en causant des dégâts supplémentaires de 20% au lieu de 10% ; cela reste actif pendant 2 tours. *MANIPULATION DES FLÉAUX : Geto manifeste un portail à ses côtés sur 3m de rayon max où il peut invoquer les malédictions qu'il veut selon leurs forme, la taille de 2m max ainsi que le diamètre qui ne disparaîtront que si ils sont détruits ou si Geto est gravement blessé ou à court d'énergie. Les fléaux de cette classe sont de niveau bronze S- ils ne peuvent que frapper l'adversaire ont une résistance de niveau 1, et coûtent 10% d'énergie à Geto pour invoquer 1 seul. Ils peuvent avoir des formes humanoides où comme des animaux, ils sont efficaces pour occuper l'adversaire. *CURSED FLARES : Geto manifeste plusieurs portails à ses côtés ou directement en dessous ou au dessus de l'adversaire couvrant jusqu'à 5m de rayon max puis de ses portails jaillissent plusieurs lames d'énergie bleues comme une pluie transperçant l'adversaire de partout. *[SPECIAL] : *ANKYLOSTONS GÉANT : Geto tends sa main vers la cible formant un portail à côté de lui ou sort un verre géant de 3m max de diamètre qui fonce sur la cible pour l'engloutir. Il peut aussi manifester le portail directement sous les jambes de l'adversaire sur 3m de rayon et le verre géant jaillira du portail pour engloutir l'adversaire. *KUCHISAKE : Geto manifeste un portail à côté de lui et du portail jaillit un esprit vengeur à l'apparence d'une femme puis elle se mets à crier déployant son domaine inné sur toute la portée de 10m et si l'adversaire se fait coincer dans ce domaine le temps est figé, l'adversaire paralysé et plusieurs ciseaux tranchent l'adversaire de partout, seuls des adversaires plus forts et equal à Geto peuvent briser la dimension en dégageant de l'énergie cela coûtera donc 15% d'énergie pour les plus forts et 30% pour les equals. *DRAGON ARC EN CIEL : Geto manifeste un portail à côté de lui et de là jaillit un dragon blanc géant long de 8m pour 2m de diamètre. Le dragon à la propriété d'avoir une peau extrêmement résistante, aucune arme ou lame normale ne peut blesser le dragon et son niveau de résistance est de 2 donc les coups des perso inférieur et equal ne feront rien au dragon. *[ULTIME] : *BLAZING MOVE",
+  "infos": [
+    "Grâce à sa technique de manipulation des fléaux Geto est très polyvalent car il peut invoquer des fléaux à volonté avec des niveaux de puissance de plus en plus grands."
+  ]
+},
+  {
+  "name": "Toji",
+  "grade": "Silver",
+  "rarete": "Legends",
+  "category": "S-",
+  "univers": "Jujutsu Kaisen",
+  "images": ["https://files.catbox.moe/toji1.jpg"],
+  "card": "https://files.catbox.moe/toji2.jpg",
+  "Price": "500k",
+  "specs": {
+    "force": 3,
+    "speed": 2,
+    "attacks": 0
+  },
+  "Moves": "*[BOOST] : *PROUESSES PHYSIQUES : Toji réalise une action de blocage transcendant sa capacité physique de base (par exemple bloquer un coup de Force 4, soit un niveau supérieur au sien) sans subir les effets de répulsion ou de brise-garde. Il peut aussi en une action annuler l'effet de retard d'un coup plus rapide qu'elle pour réagir, par exemple dévier ou saisir un coup d'un adversaire plus fort que lui (jusqu'à S+) sans perdre de Stamina (limite : 1/3, utilisable 1 fois après 2 tours).",
+  "infos": [
+    "Toji Fushiguro est un assassin légendaire sans énergie occulte dont la Restriction Céleste pousse ses capacités physiques, sensorielles et sa vitesse au-delà des limites humaines. *ARMES : Toji possède 2 armes, il peut dégainer une à la fois de la bouche du fléau sur son cou. La première arme est Split soul katana : un katana de 1m qui après avoir transpercer l'adversaire le tue immédiatement car il touche directement l'âme de la cible, seuls des gens pouvant régénérer les dommages sur leurs âmes peuvent y survivre. La deuxième arme est Spear of heaven : c'est une petite lame de 30cm qui a pour effet d'annuler les sorts d'énergie occulte actifs au contact, donc même les domaines simples ou l'Infini de Gojo, il peut aussi coller la lame à une chaîne de 10m pour atteindre cette portée. Toji peut donc tirer les deux l'un après l'autre."
+  ]
+}, 
+{
+  "name": "Geto",
+  "grade": "Bronze",
+  "rarete": "Ultra",
+  "category": "S+",
+  "univers": "Jujutsu Kaisen",
+  "images": ["https://files.catbox.moe/geto1.jpg"],
+  "card": "https://files.catbox.moe/geto2.jpg",
+  "Price": "400k",
+  "specs": {
+    "force": 1,
+    "speed": 1,
+    "attacks": 1
+  },
+  "Moves": "*[BASIC] : *CURSED ENERGY FISTS : l'utilisateur recouvre ses poings ou son poing d'énergie occulte, ce qui augmente sa puissance de frappe physique à close distance (portée 50cm) en causant des dégâts supplémentaires de 20% au lieu de 10% ; cela reste actif pendant 2 tours. *MANIPULATION DES FLÉAUX : Geto manifeste un portail à ses côtés sur 3m de rayon max où il peut invoquer les malédictions qu'il veut selon leurs forme, la taille de 2m max ainsi que le diamètre qui ne disparaîtront que si ils sont détruits ou si Geto est gravement blessé ou à court d'énergie. Les fléaux de cette classe sont de niveau bronze S- ils ne peuvent que frapper l'adversaire ont une résistance de niveau 1, et coûtent 10% d'énergie à Geto pour invoquer 1 seul. Ils peuvent avoir des formes humanoides où comme des animaux, ils sont efficaces pour occuper l'adversaire. *CURSED FLARES : Geto manifeste plusieurs portails à ses côtés ou directement en dessous ou au dessus de l'adversaire couvrant jusqu'à 5m de rayon max puis de ses portails jaillissent plusieurs lames d'énergie bleues comme une pluie transperçant l'adversaire de partout. *[SPECIAL] : *ANKYLOSTONS GÉANT : Geto tends sa main vers la cible formant un portail à côté de lui ou sort un verre géant de 3m max de diamètre qui fonce sur la cible pour l'engloutir. Il peut aussi manifester le portail directement sous les jambes de l'adversaire sur 3m de rayon et le verre géant jaillira du portail pour engloutir l'adversaire. *KUCHISAKE : Geto manifeste un portail à côté de lui et du portail jaillit un esprit vengeur à l'apparence d'une femme puis elle se mets à crier déployant son domaine inné sur toute la portée de 10m et si l'adversaire se fait coincer dans ce domaine le temps est figé, l'adversaire paralysé et plusieurs ciseaux tranchent l'adversaire de partout, seuls des adversaires plus forts et equal à Geto peuvent briser la dimension en dégageant de l'énergie cela coûtera donc 15% d'énergie pour les plus forts et 30% pour les equals. *DRAGON ARC EN CIEL : Geto manifeste un portail à côté de lui et de là jaillit un dragon blanc géant long de 8m pour 2m de diamètre. Le dragon à la propriété d'avoir une peau extrêmement résistante, aucune arme ou lame normale ne peut blesser le dragon et son niveau de résistance est de 2 donc les coups des perso inférieur et equal ne feront rien au dragon. *[ULTIME] : *SUPRÊME ART: UZUMAKI : Geto lève le doigt vers le ciel concentrant de l'énergie occulte comme une sphère noire puis la sphère devient géante étant une combinaison de tous les fléaux en sa possession qu'il lance sur son adversaire couvrant 5m de diamètre. Au contact l'adversaire se fait complètement annihiler.",
+  "infos": [
+    "Grâce à sa technique de manipulation des fléaux Geto est très polyvalent car il peut invoquer des fléaux à volonté avec des niveaux de puissance de plus en plus grands. *ARME : Nunchaku de 2m de long max avec une chaîne qui relie les deux bouts."
+  ]
+}, 
+{
+  "name": "Miguel",
+  "grade": "Bronze",
+  "rarete": "Sparking",
+  "category": "S-",
+  "univers": "Jujutsu Kaisen",
+  "images": ["https://files.catbox.moe/miguel1.jpg"],
+  "card": "https://files.catbox.moe/miguel2.jpg",
+  "Price": "100k",
+  "specs": {
+    "force": 2,
+    "speed": 1,
+    "attacks": 0
+  },
+  "Moves": "*[BASIC] : *CURSED ENERGY FISTS : l'utilisateur recouvre ses poings ou son poing d'énergie occulte, ce qui augmente sa puissance de frappe physique à close distance (portée 50cm) en causant des dégâts supplémentaires de 20% au lieu de 10% ; cela reste actif pendant 2 tours. *[SPECIAL] : *CADENCE HAKUNA LAANA : pour activer Miguel fait un jeu de jambe rapide comme une danse puis après ça son sort réduit la vitesse et la précision des attaques qui arrivent vers lui donc il ne pourra pas être touché par l'attaque qui le manquera à cause la précision, cette effet dure 1 tours. *[ULTIME] : *BLAZING MOVE",
+  "infos": [
+    "Miguel est un exorciste de Classe Spéciale réputé pour sa puissance physique brute, son sens du rythme et sa capacité à tenir tête à Satoru Gojo grâce à sa technique et ses artefacts. *ARMES: Black Rope (Corde Noire), une longue corde tissée d'énergie occulte de 1m capable de perturber et d'annuler les techniques et sorts actifs défensifs comme l'infini, les boucliers d'énergie, les défenses d'énergie ect... au contact (mais uniquement de niveau basics, pour les sorts de niveau spécial il faut qu'il frappe deux fois de suite pour briser et annuler)."
+  ]
+}, 
+  {
+  "name": "Choso",
+  "grade": "Bronze",
+  "rarete": "Sparking",
+  "category": "S",
+  "univers": "Jujutsu Kaisen",
+  "images": ["https://files.catbox.moe/choso1.jpg"],
+  "card": "https://files.catbox.moe/choso2.jpg",
+  "Price": "200k",
+  "specs": {
+    "force": 2,
+    "speed": 1,
+    "attacks": 1
+  },
+  "Moves": "*[BASIC] : *CURSED ENERGY FISTS : l'utilisateur recouvre ses poings ou son poing d'énergie occulte, ce qui augmente sa puissance de frappe physique à close distance (portée 50cm) en causant des dégâts supplémentaires de 20% au lieu de 10% ; cela reste actif pendant 2 tours. *MANIPULATION DU SANG : Choso façonne son sang en lames fines de 1m de long ou un long fouet de sang ayant une portée de 5m max tout ça pour 10% d'énergie. *BLOOD HARDERING : Choso concentre tout son sang sur une partie de son corps ce qui rends cette partie extrêmement solide pendant 2 tours, seuls les adversaires avec une force 3 ou une attaque peut briser la couche de sang formée à cette endroit. Cela dure 2 tours. *[SPECIAL] : *PIERCING BLOOD : Choso joint ses deux mains vers la cible condensant son sang à haute pression entre ses paumes puis il propulse un laser fin tranchant jusqu'à 15m de portée très rapide fonçant sur cible à grande vitesse pour le transpercer. Ce laser de sang est assez tranchant pour découper le béton où des structures solides. Après avoir tirer Choso peut modifier la trajectoire avec ses mouvements de mains mais le laser devient moins rapide donc désormais vitesse bronze. *FLOWING RED SCALE : Choso condense le flux de sang de son corps puis il peut se déplacer de manière très rapide pour prendre son adversaire de vitesse où esquiver à très grande vitesse. *[ULTIME] : *SUPERNOVA : Choso tends sa main concentrant une sphère de sang puis il lance la sphère sur l'adversaire faisant exploser la sphère en plusieurs petites sphères de sang qui explose autour de l'adversaire sur 5m de rayon provoquant une détonation multidirectionnelle frappant l'adversaire de tous les côtés pour un maximum de dégâts.",
+  "infos": [
+    "Frère aîné des Utérus Maudits, Choso maîtrise la Manipulation du Sang avec une précision létale et peut convertir son énergie occulte en sang tant qu'il conserve ses réserves. REGENERATION : Grâce à sa manipulation du sang, Choso peut refermer ses blessures où recoller des membres du corps coupés immédiatement pour 10% d'énergie."
+  ]
+},
+  {
+  "name": "Naoya",
+  "grade": "Bronze",
+  "rarete": "Ultra",
+  "category": "S",
+  "univers": "Jujutsu Kaisen",
+  "images": ["https://files.catbox.moe/naoya1.jpg"],
+  "card": "https://files.catbox.moe/naoya2.jpg",
+  "Price": "200k",
+  "specs": {
+    "force": 1,
+    "speed": 1,
+    "attacks": 1
+  },
+  "Moves": "*[BASIC] : *CURSED ENERGY FISTS : l'utilisateur recouvre ses poings ou son poing d'énergie occulte, ce qui augmente sa puissance de frappe physique à close distance (portée 50cm) en causant des dégâts supplémentaires de 20% au lieu de 10% ; cela reste actif pendant 2 tours. *PROJECTION SORCERY : Naoya recouvre sa main d'énergie occulte grisâtre puis il frappe son adversaire d'un coup de poing où pose sa paume de main sur son adversaire. Si il y'a contact la règle des 24 FPS s'active ce qui fait que l'adversaire se fige pendant 1 tour. Si l'adversaire est trois fois où plus plus fort que Naoya alors là l'adversaire aura juste un retard de 1s pendant 2 tours. *[SPECIAL] : *IMPACT PROJECTION RUN : Naoya se mets en position de course dégageant de l'énergie occulte puis il fonce à une vitesse fulgurante sur l'adversaire en ligne frontale pour venir lui porter un violent coup de poing à puissance décuplé à cause de la vitesse de projection en 24FPS causant une onde de choc et des dégâts sur son passage. Il peut atteindre la cible jusqu'à 50m. *[ULTIME] : *BLAZING MOVE",
+  "infos": [
+    "Héritier arrogant du clan Zenin obsédé par la vitesse et la supériorité hiérarchique, Naoya maîtrise la Projection Sorcery avec une fluidité redoutable. *ARMES: Couteau de 20cm."
+  ]
+},
+{
+  "name": "Dagon",
+  "grade": "Bronze",
+  "rarete": "Sparking",
+  "category": "S super",
+  "univers": "Jujutsu Kaisen",
+  "images": ["https://files.catbox.moe/dagon1.jpg"],
+  "card": "https://files.catbox.moe/dagon2.jpg",
+  "Price": "250k",
+  "specs": {
+    "force": 2,
+    "speed": 1,
+    "attacks": 2
+  },
+  "Moves": "*[BASIC] : *CURSED ENERGY FISTS : l'utilisateur recouvre ses poings ou son poing d'énergie occulte, ce qui augmente sa puissance de frappe physique à close distance (portée 50cm) en causant des dégâts supplémentaires de 20% au lieu de 10% ; cela reste actif pendant 2 tours. *SEA SHIKIGAMI : Dagon tends sa main vers la cible manifestant des piranhas sortant de son corps puis il les envoie sur la cible comme une vague de piranhas qui causeront des dégâts à la cible par morsures couvrant 3m de Rayon. *WATER BALLS : Dagon tends ses mains vers la cible générant des boules d'eau sortent depuis son corps et puis les boules foncent sur l'adversaire pour causer plusieurs explosions d'eau au contact couvrant 3m de diamètre. *WATER JET : Dagon gonfle ses tentacules au niveau de la bouche chargeant un boule d'eau puis il relâche ensuite comme un canon d'eau fin de 2m sur la cible. *[SPECIAL] : *WATER TORRENT : Dagon tends ses deux mains vers la cible concentrant une grosse boule d'eau puis la boule explose formant un torrent d'eau de 8m de diamètre et 5m de hauteur fonçant à grande vitesse sur la cible pour l'emporter et causer des dégâts. *[ULTIME] : *DOMAINE EXPANSION: HORIZON OF THE CAPTIVATING SKANDHA : Dagon fait un signe des deux mains puis répand son territoire sur sa portée de 10m ce qui fait que ses adversaires dans la zone se retrouvent piégés dans son territoire. Une plage Paradisiaque où l'adversaire et Dagon sont sur le bord de l'océan. À l'intérieur de ce territoire toutes les attaques lancées par Dagon touchent automatiquement leurs cible et Dagon ne perds pas d'énergie en lançant les sorts à l'intérieur de son territoire pendant 2 tours. Il peut faire apparaître n'importe qu'elle créature marine avec une taille max de 15m et des vagues de 10m max de haut pour repousser l'adversaire vers les hauts profondes. Après une extension de territoire il y'a une burnout donc impossible d'utiliser ses sorts pendant 2 tours.",
+  "infos": [
+    "Fléau de Classe Spéciale issu de la peur des océans, Dagon possède d'immenses réserves d'énergie occulte, des shikigamis aquatiques et un territoire à coup sûr (Horizon de la Skandha). *REGENERATION : régénération immediate des membres coupés et des blessures. *VOL : Dagon peut voler. Avec son extension de territoire il est extrêmement dangereux."
+  ]
+}, 
+  
+
+
+
+
+
+
 
 
 
